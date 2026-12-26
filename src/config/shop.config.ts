@@ -38,7 +38,7 @@ export const shopConfig = {
    * No "+", no spaces, no dashes or the wa.me link breaks (BUG 4.2).
    * Official studio contact.
    */
-  whatsappNumber: env["VITE_WHATSAPP_NUMBER"]?.trim() || "918853077168",
+  whatsappNumber: env["VITE_WHATSAPP_NUMBER"]?.trim() || "+91 88530 77168",
 
   /** Instagram handle (no "@" required in value, kept for display). */
   instagramHandle: env["VITE_INSTAGRAM_HANDLE"] ?? "srikurtihouse_",
@@ -92,7 +92,7 @@ export const shopConfig = {
   /** Hero headline — first line white, second line gold italic. */
   hero: {
     part1: "Sri Kurti House",
-    part2: "Lucknowi Chikan Art",
+    part2: "Lucknowi Art",
   },
 
   /**
